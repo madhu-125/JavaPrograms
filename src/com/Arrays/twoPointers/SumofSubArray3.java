@@ -1,4 +1,4 @@
-package com.Arrays;
+package com.Arrays.twoPointers;
 
 public class SumofSubArray3 {
 	public static void main(String[] args) {
