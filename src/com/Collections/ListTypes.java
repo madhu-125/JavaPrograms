@@ -87,4 +87,5 @@ public class ListTypes {
 		System.out.println(details);
 	}
 
+	
 }

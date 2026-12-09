@@ -28,6 +28,7 @@ public class HospitalPortal {
 			e.printStackTrace();
 			
 		}
+		
 
 		System.out.println("-------------------------------------------");
 		System.out.println();

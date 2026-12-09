@@ -86,6 +86,7 @@ class DrivingTestNOtQualifieldException extends Exception {
 	}
 }
 
+
 class InsufficentAmountException extends Exception {
 	InsufficentAmountException(String msg) {
 		super(msg);
