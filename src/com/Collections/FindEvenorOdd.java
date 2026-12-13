@@ -15,15 +15,19 @@ public class FindEvenorOdd {
 
 		Iterator<Integer> itr = list.iterator();
 		int count = 0;
+		int count1 = 0;
 		for (Integer li : list) {
 			System.out.println(li);
-			count++;
+
 			if (li % 2 == 0) {
-				System.out.println("Even value are : " + li + "----> Count number : " + count);
+				count++;
 			} else {
-				System.out.println("Odd value are : " + li + "----> Count number : " + count);
+				count1++;
+
 			}
 		}
+		System.out.println("Even value Count number : " + count);
+		System.out.println("Odd value Count number : " + count1);
 
 	}
 }
