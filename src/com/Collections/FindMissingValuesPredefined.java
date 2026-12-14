@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-public class MissingNumbers {
+public class FindMissingValuesPredefined {
 
 	public static void main(String[] args) {
 
