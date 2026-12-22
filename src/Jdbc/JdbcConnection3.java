@@ -16,8 +16,8 @@ public class JdbcConnection3 {
 
 			PreparedStatement ps = con.prepareStatement("insert into student values(?,?,?)");
 
-			ps.setInt(1, 1);
-			ps.setString(2, "Madhu");
+			ps.setInt(1, 6);
+			ps.setString(2, "Yashwanth");
 			ps.setInt(3, 100);
 
 			int n = ps.executeUpdate();
@@ -28,7 +28,9 @@ public class JdbcConnection3 {
 			}
 
 			System.out.println("--------------------");
+			
 			String sql = "select * from student";
+
 			ResultSet rs = ps.executeQuery(sql);
 
 			while (rs.next()) {
