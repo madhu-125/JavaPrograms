@@ -8,6 +8,7 @@
 	<classpathentry kind="src" path="src"/>
 	<classpathentry kind="src" path="Oops"/>
 	<classpathentry kind="src" path="DSA"/>
+	<classpathentry kind="src" path="JDBC"/>
 	<classpathentry kind="lib" path="C:/Users/amadh/Downloads/mysql-connector-j-26.10.0/mysql-connector-j-26.10.0/mysql-connector-j-26.10.0.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
