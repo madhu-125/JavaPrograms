@@ -1,8 +1,7 @@
-package com.Collections.LinkedList;
+package com.CollectionsComparable_comparetor;
 
 import java.util.List;
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Collections;
 
 public class EmployeeTest {

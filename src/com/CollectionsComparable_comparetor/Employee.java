@@ -1,4 +1,4 @@
-package com.Collections.LinkedList;
+package com.CollectionsComparable_comparetor;
 
 public class Employee implements Comparable<Employee> {
 
